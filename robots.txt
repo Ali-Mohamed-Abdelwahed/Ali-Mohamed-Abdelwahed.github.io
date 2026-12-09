@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ali-mohamed-abdelwahed.github.io/sitemap.xml
